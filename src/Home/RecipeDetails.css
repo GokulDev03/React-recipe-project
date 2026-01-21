@@ -1,0 +1,97 @@
+.recipe-details {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+  font-family: "Segoe UI", sans-serif;
+}
+
+.recipe-details button {
+  background: #6a1b9a;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+.recipe-details button:hover {
+  background: #4a148c;
+}
+
+.recipe-details h1 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.recipe-details img {
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;
+  border-radius: 14px;
+  margin-bottom: 20px;
+}
+
+.recipe-details p {
+  font-size: 16px;
+  margin: 6px 0;
+  color: #444;
+}
+
+.recipe-details h3 {
+  margin-top: 25px;
+  margin-bottom: 10px;
+  color: #6a1b9a;
+}
+
+.recipe-details ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-left: 20px;
+}
+
+.recipe-details li {
+  margin-bottom: 6px;
+  color: #333;
+  list-style: none;
+  background-color: #a5a3a3;
+  padding: 5px 10px;
+  border-radius: 10px;
+  color: #000000;
+}
+.recipe-details img {
+  width: 500px;
+}
+.color {
+  display: flex;
+  gap: 10px;
+}
+.instructions {
+  background-color: #fff;
+}
+.veg {
+  background-color: green;
+  width: 50px;
+  padding: 5px;
+  border-radius: 10px;
+  text-align: center;
+}
+.nonveg {
+  background-color: #f55b5b;
+  width: 50px;
+  padding: 5px;
+  border-radius: 10px;
+  text-align: center;
+}
+.ins {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.ins li{
+  font-size: 20px;
+}

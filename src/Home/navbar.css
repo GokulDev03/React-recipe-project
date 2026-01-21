@@ -1,0 +1,43 @@
+/* *{
+    margin: 0;
+    padding: 0;
+
+}
+.navbar{
+    background-color:rgb(234, 127, 197) ;
+    display: flex;
+    justify-content:space-between;
+} */
+ .navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: blueviolet;
+  padding: 12px 20px;
+  color: white;
+  gap: 15px;
+}
+
+/* App Title */
+.navbar h2 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* Search input */
+.navbar input[type="search"] {
+  flex: 1;
+  border: none;
+  max-width: 350px;
+  padding: 8px 12px;
+  border-radius: 20px;
+  border: no
+}
+.navbar button{
+    background-color: rgb(21, 183, 21);
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 10px;    
+}
